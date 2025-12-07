@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+yfinance
+transformers
+torch
+sentencepiece
+streamlit
+openai
